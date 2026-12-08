@@ -1,0 +1,18 @@
+id = "playlist-shortcuts"
+name = "Playlist Shortcuts"
+description = "Put the playlists you choose on the Main Menu, under Playlists."
+version = "0.1.0"
+author = "Dr.RetroMod"
+license = "GPL-3.0-only"
+api = "2.4"
+stability = "alpha"
+category = "media"
+
+[[module]]
+name = "main"
+trigger = "always"
+
+[[asset]]
+name = "settings-playlist-shortcuts"
+file = "assets/settings-playlist-shortcuts.png"
+kind = "icon"
